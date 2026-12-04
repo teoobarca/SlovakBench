@@ -8,7 +8,7 @@
   "workers_dev": true,
   "preview_urls": false,
   // slovakbench.sk expires on 2026-12-15; the site lives on slovakbench.teodorbarca.com.
-  "routes": [{ "pattern": "slovakbench.hamper.dev", "custom_domain": true }],
+  "routes": [{ "pattern": "slovakbench.teodorbarca.com", "custom_domain": true }],
   "assets": {
     "directory": "../out",
     "binding": "ASSETS",
