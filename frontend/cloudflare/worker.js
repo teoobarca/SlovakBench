@@ -20,19 +20,20 @@ export default {
         url.pathname = "/en";
         return Response.redirect(url.toString(), 307);
       }
-      return serve(env, url, "/sk");
+      return serve(env, request, url, "/sk");
     }
 
     // Client-side navigation to "/" asks for the root's RSC payloads.
-    if (path === "/index.txt") return serve(env, url, "/sk.txt");
-    if (path.startsWith("/__next.")) return serve(env, url, `/sk${path}`);
+    if (path === "/index.txt") return serve(env, request, url, "/sk.txt");
+    if (path.startsWith("/__next.")) return serve(env, request, url, `/sk${path}`);
 
     return env.ASSETS.fetch(request);
   },
 };
 
-function serve(env, url, assetPath) {
+// Same method and headers (HEAD, If-None-Match), different asset path.
+function serve(env, request, url, assetPath) {
   const target = new URL(url);
   target.pathname = assetPath;
-  return env.ASSETS.fetch(new Request(target));
+  return env.ASSETS.fetch(new Request(target, request));
 }
