@@ -12,7 +12,7 @@
   <a href="#-benchmark-tasks">Tasks</a> •
   <a href="#-quick-start">Quick Start</a> •
   <a href="#-methodology">Methodology</a> •
-  <a href="https://slovakbench.sk">Live Leaderboard</a>
+  <a href="https://slovakbench.teodorbarca.com">Live Leaderboard</a>
 </p>
 
 ---

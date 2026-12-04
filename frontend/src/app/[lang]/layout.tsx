@@ -23,12 +23,26 @@ const jetbrainsMono = JetBrains_Mono({
   weight: ["400", "500", "600"],
 });
 
+// Public address of the site (slovakbench.sk was retired in December 2026).
+const SITE_URL = "https://slovakbench.teodorbarca.com";
+
+export const dynamicParams = false;
+
+export function generateStaticParams() {
+  return [{ lang: "sk" }, { lang: "en" }];
+}
+
 export async function generateMetadata({ params }: { params: Promise<{ lang: string }> }): Promise<Metadata> {
   const { lang } = await params;
   const t = translations[lang as Language] || translations.sk;
   return {
+    metadataBase: new URL(SITE_URL),
     title: t.meta.title,
     description: t.meta.description,
+    alternates: {
+      canonical: lang === "en" ? "/en" : "/",
+      languages: { sk: "/", en: "/en" },
+    },
   };
 }
 
