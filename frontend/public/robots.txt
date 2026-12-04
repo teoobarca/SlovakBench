@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://slovakbench.hamper.dev/sitemap.xml
