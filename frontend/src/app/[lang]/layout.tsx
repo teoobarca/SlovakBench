@@ -24,7 +24,7 @@ const jetbrainsMono = JetBrains_Mono({
 });
 
 // Public address of the site (slovakbench.sk was retired in December 2026).
-const SITE_URL = "https://slovakbench.hamper.dev";
+const SITE_URL = "https://slovakbench.teodorbarca.com";
 
 export const dynamicParams = false;
 

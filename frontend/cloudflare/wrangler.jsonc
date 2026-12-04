@@ -7,7 +7,7 @@
   "compatibility_date": "2026-12-01",
   "workers_dev": true,
   "preview_urls": false,
-  // Owner decision 2026-12-04: slovakbench.sk expires, the site lives on hamper.dev.
+  // slovakbench.sk expires on 2026-12-15; the site lives on slovakbench.teodorbarca.com.
   "routes": [{ "pattern": "slovakbench.hamper.dev", "custom_domain": true }],
   "assets": {
     "directory": "../out",

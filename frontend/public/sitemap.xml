@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>https://slovakbench.hamper.dev/</loc>
-    <xhtml:link rel="alternate" hreflang="sk" href="https://slovakbench.hamper.dev/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://slovakbench.hamper.dev/en"/>
+    <loc>https://slovakbench.teodorbarca.com/</loc>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://slovakbench.teodorbarca.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://slovakbench.teodorbarca.com/en"/>
   </url>
   <url>
-    <loc>https://slovakbench.hamper.dev/en</loc>
-    <xhtml:link rel="alternate" hreflang="sk" href="https://slovakbench.hamper.dev/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://slovakbench.hamper.dev/en"/>
+    <loc>https://slovakbench.teodorbarca.com/en</loc>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://slovakbench.teodorbarca.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://slovakbench.teodorbarca.com/en"/>
   </url>
 </urlset>
